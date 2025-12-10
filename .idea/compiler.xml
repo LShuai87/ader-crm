@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Annotation profile for ader-crm" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="D:/dev/apache-maven-3.9.9/repo/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="ader-file" />
+        <module name="ader-report" />
+        <module name="ader-start" />
+        <module name="ader-order" />
+        <module name="ader-sync" />
+        <module name="ader-product" />
+        <module name="ader-customer" />
+        <module name="ader-auth" />
+        <module name="ader-common" />
+        <module name="ader-framework" />
+        <module name="ader-integration" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.ader</groupId>
+        <artifactId>ader-crm</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+    <artifactId>ader-start</artifactId>
+    <name>ader-start</name>
+    <description>Application Startup Module</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-system</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-customer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-auth</artifactId>
+        </dependency>
+        
+        <!-- New Modules -->
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-order</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-product</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-report</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-integration</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-sync</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.ader</groupId>
+            <artifactId>ader-file</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>${spring-boot.version}</version>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
